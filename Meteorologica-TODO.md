@@ -3,6 +3,9 @@
 ##Features
 - [ ] It would be cool to extract resources which would each take in a date (`ddmmyyyy`) and return a `.csv` file of that day's usage. We need to determine how they would signal to `Meteorologica` that they had finished writing to the file. Perhaps they could move it to a directory, or signal with an HTTP request. This way we could extract the GCP, Azure, and AWS clients as separate repos with binaries to generate. This would also allow future resources to be added easily, such as a Pagerduty resource to track spending.
 - [ ] Each usage should return `Daily Normalized Usage` instead of `Monthly Normalized Usage`
+    - Challenge: AWS could never know which day it is getting usage for, only the month. The data does not provide daily granularity.
+    - GCP is easy to get daily usages.
+    - Azure can get daily usage because the day is listed in the file.
 
 
 ##Performance
